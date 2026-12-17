@@ -1,0 +1,9 @@
+# 构建产物
+build/
+*.app
+
+# 生成的图标中间文件（可运行 assets/make_icons.py 重新生成）
+assets/FinderCut.iconset/
+
+# 系统文件
+.DS_Store
