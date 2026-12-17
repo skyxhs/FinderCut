@@ -1,5 +1,7 @@
 # FinderCut
 
+[![CI](https://github.com/skyxhs/FinderCut/actions/workflows/ci.yml/badge.svg)](https://github.com/skyxhs/FinderCut/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/skyxhs/FinderCut)](https://github.com/skyxhs/FinderCut/releases/latest)
+
 <img src="assets/AppIcon_1024.png" width="128" align="right" alt="FinderCut 图标">
 
 让 macOS 访达（Finder）里的 **⌘X 真正“剪切”文件、⌘V “粘贴”（移动）**，像 Windows 的 Ctrl+X / Ctrl+V 一样。
@@ -15,6 +17,12 @@
 - 单实例锁（`flock`），重复启动不会出现两个图标
 
 ## 安装 / 构建
+
+### 直接下载
+
+到 [Releases](https://github.com/skyxhs/FinderCut/releases/latest) 下载 `FinderCut-*-macOS-arm64.zip`（macOS 13+，Apple Silicon），解压后把 `FinderCut.app` 拖进「应用程序」。首次打开请右键 → 打开（ad-hoc 签名、未公证），随后在 系统设置 → 隐私与安全性 → 辅助功能 中勾选 FinderCut。
+
+### 从源码构建
 
 需要 Xcode 命令行工具（`swiftc`）。
 
